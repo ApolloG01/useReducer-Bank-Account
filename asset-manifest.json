@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/useReducer-Bank-Account/static/css/main.cdd9eae3.css",
+    "main.js": "/useReducer-Bank-Account/static/js/main.9650cf27.js",
+    "index.html": "/useReducer-Bank-Account/index.html",
+    "main.cdd9eae3.css.map": "/useReducer-Bank-Account/static/css/main.cdd9eae3.css.map",
+    "main.9650cf27.js.map": "/useReducer-Bank-Account/static/js/main.9650cf27.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cdd9eae3.css",
+    "static/js/main.9650cf27.js"
+  ]
+}
